@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "TubeVault",
+  "version": "0.2",
+  "description": "Saves YouTube videos to your vault with one click",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TubeVault — Save this video"
+  }
+}

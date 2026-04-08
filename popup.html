@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TubeVault</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="tv-header">
+      <h1><span class="tv-logo">🎬</span> TubeVault</h1>
+      <p class="tv-subtitle">Your last 5 saved videos</p>
+    </header>
+
+    <div id="status" class="tv-status hidden"></div>
+
+    <div id="video-list" class="tv-list">
+      <div class="tv-loading">Loading…</div>
+    </div>
+
+    <footer class="tv-footer">
+      <a id="open-supabase" href="#" target="_blank" rel="noopener">Open Supabase →</a>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

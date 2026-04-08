@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 320px;
+  background: #0f0f0f;
+  color: #f1f1f1;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+}
+
+.tv-header {
+  padding: 14px 16px 10px;
+  border-bottom: 1px solid #272727;
+  background: #1a1a1a;
+}
+
+.tv-header h1 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff0000;
+  letter-spacing: 0.2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tv-logo {
+  font-size: 18px;
+}
+
+.tv-subtitle {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #aaa;
+}
+
+.tv-status {
+  margin: 8px 12px 0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.tv-status.hidden {
+  display: none;
+}
+
+.tv-status--info {
+  background: #1f3a5f;
+  color: #cfe2ff;
+}
+
+.tv-status--success {
+  background: #14532d;
+  color: #c6f6d5;
+}
+
+.tv-status--warn {
+  background: #5a3a00;
+  color: #ffe2b3;
+}
+
+.tv-status--error {
+  background: #5c1a1a;
+  color: #ffd2d2;
+}
+
+.tv-list {
+  padding: 8px;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.tv-loading,
+.tv-empty,
+.tv-error {
+  padding: 24px 12px;
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.tv-error {
+  color: #ff8a8a;
+}
+
+.tv-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.tv-card + .tv-card {
+  margin-top: 4px;
+}
+
+.tv-card:hover {
+  background: #272727;
+}
+
+.tv-thumb {
+  width: 80px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+  background: #000;
+}
+
+.tv-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.tv-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #f1f1f1;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tv-time {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #888;
+}
+
+.tv-footer {
+  padding: 10px 16px;
+  border-top: 1px solid #272727;
+  background: #1a1a1a;
+  text-align: center;
+}
+
+.tv-footer a {
+  color: #888;
+  text-decoration: none;
+  font-size: 11px;
+  transition: color 0.15s ease;
+}
+
+.tv-footer a:hover {
+  color: #ff0000;
+}
+
+/* Scrollbar */
+.tv-list::-webkit-scrollbar {
+  width: 8px;
+}
+.tv-list::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+.tv-list::-webkit-scrollbar-thumb {
+  background: #303030;
+  border-radius: 4px;
+}
+.tv-list::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
